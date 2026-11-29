@@ -1,30 +1,30 @@
 class Hoja < Formula
   desc "Theme-aware terminal PDF, paper, and LaTeX reader for Ghostty and Rex"
   homepage "https://hoja.crafter.run"
-  version "0.2.0"
+  version "0.2.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/crafter-station/hoja/releases/download/v0.2.0/hoja-v0.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "47af80a722c4f509251e4843eea3ced7225990008b8fbfbd0009a0647a95e026"
+      url "https://github.com/crafter-station/hoja/releases/download/v0.2.1/hoja-v0.2.1-aarch64-apple-darwin.tar.gz"
+      sha256 "1d35d13d639a06357c1abe7a0d964782edea3fe38e87a1b3654c629ec8dbf409"
     end
 
     on_intel do
-      url "https://github.com/crafter-station/hoja/releases/download/v0.2.0/hoja-v0.2.0-x86_64-apple-darwin.tar.gz"
-      sha256 "243af9cf2c952661748557532844c4c23e9087fcbef2c2977f10699a6acb3c79"
+      url "https://github.com/crafter-station/hoja/releases/download/v0.2.1/hoja-v0.2.1-x86_64-apple-darwin.tar.gz"
+      sha256 "45774d671b711cdc95c7835b02f5065f5e7d9eaafaed3fa761d808d47d552d32"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/crafter-station/hoja/releases/download/v0.2.0/hoja-v0.2.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "fe78ee328543a99b2ad59105e41795981a4578bb5362cbd6a1597919514e5733"
+      url "https://github.com/crafter-station/hoja/releases/download/v0.2.1/hoja-v0.2.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "32289a2d16c0ebac8dd6004555bb38a0bee2500d734d051e9ee5c73ef0323478"
     end
 
     on_intel do
-      url "https://github.com/crafter-station/hoja/releases/download/v0.2.0/hoja-v0.2.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d78378d0d42378789a4c82d5ee533fb5b1c8f3c7c9dea141550cf85c0162e071"
+      url "https://github.com/crafter-station/hoja/releases/download/v0.2.1/hoja-v0.2.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b5ea56a9b41e61a8d10553fdc7717bde70f9c5f769a1f9deb61f5e1f98c50a1c"
     end
   end
 
